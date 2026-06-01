@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Mi primera página con JQuery</title>
+        <script src="./js/jquery.js"></script>
+    </head>
+    <body>
+        <h1>hola</h1>
+        <input type="number" placeholder="Ingrese su valor" id="neto">
+        <button id="btn">iva</button>
+        <button id="btn2">retencion </button>
+
+        <span id="resultado"></span >
+        <script>
+            $("#btn").click(
+                function () {
+                    //Recupero los datos desde los input
+                    let number = $("#neto").val();
+                    
+                     //Realizo la operación aritmética
+                    let resultado = number * 0.19;
+                    //Muestro el resultado en el párrafo
+                    $("#resultado").text("el valor del iva es: " + resultado);
+                }
+            );
+            $("#btn2").click(
+                function () {
+                    //Recupero los datos desde los input
+                    let number = $("#neto").val();
+                    
+                     //Realizo la operación aritmética
+                    let resultado = number * 0.1525;
+                    //Muestro el resultado en el párrafo
+                    $("#resultado").text("el valor de la retención es: " + resultado);
+                }
+            );
+        </script>
+    </body>
+</html>

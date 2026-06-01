@@ -1,0 +1,43 @@
+a {
+     text-decoration:none;
+  }            
+   .titulo-sitio {
+     color: #2c4550;
+     font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     font-weight:700;
+     padding:20px;
+     border-style:groove;
+     border-width:20px;
+     background-color:#76bbc8fa;
+     text-align: center;
+  }
+   #mensaje-bienvenida {
+                font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+                color:#3c2c50;
+                font-size:x-large
+            }
+            .menu-principal {
+                font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+                color:blue;
+                list-style-type:none;
+                display:flex;
+                gap:20px;
+                background-color:#f6c480;
+                font-size:20px;
+            }
+             .titulo-seccion {
+                font-family:'Courier New', Courier, monospace;
+                color:#2c4550;
+            }
+            .lista-avisos {
+                font-family:Verdana, Geneva, Tahoma, sans-serif;
+                color:#45502c;
+            }
+            #aviso-importante {
+                font-weight:bold
+            }
+            .texto-footer {
+                font-family:'Times New Roman', Times, serif;
+                color:#502c40;
+                font-size:larger;
+            }
